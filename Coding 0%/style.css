@@ -1,0 +1,335 @@
+/* =========================
+   RESET & GLOBAL
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+.wrapper {
+    width: 90%;
+    margin: auto;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+nav {
+    background: #0d47a1;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav .wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.menu ul,
+.menu ui {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #ffeb3b;
+}
+
+/* =========================
+   BUTTON
+========================= */
+.tbl-biru {
+    background: #1565c0;
+    padding: 8px 18px;
+    border-radius: 25px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+    font-size: 14px;
+    display: inline-block;
+}
+
+.tbl-biru:hover {
+    background: #0d47a1;
+    transform: scale(1.05);
+}
+
+/* =========================
+   SECTION UMUM
+========================= */
+section {
+    padding: 60px 0;
+}
+
+.kolom h2 {
+    font-size: 32px;
+    color: #0d47a1;
+    margin-bottom: 15px;
+}
+
+.Deskripsi {
+    color: #666;
+    margin-bottom: 10px;
+}
+
+/* =========================
+   HOME
+========================= */
+#Menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+#Menu img {
+    max-width: 300px;
+}
+
+/* =========================
+   JENJANG
+========================= */
+.tengah {
+    text-align: center;
+}
+
+.tutor.list {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.kartu-tutor {
+    background: white;
+    width: 280px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    text-align: center;
+}
+
+.kartu-tutor:hover {
+    transform: translateY(-10px);
+}
+
+.kartu-tutor img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.kartu-tutor h3 {
+    margin: 10px 0;
+    color: #0d47a1;
+}
+
+.kartu-tutor p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.kartu-tutor ul {
+    text-align: left;
+    padding-left: 20px;
+    margin-bottom: 10px;
+}
+
+.kartu-tutor ul li {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+/* =========================
+   EKSTRAKULIKULER
+========================= */
+.patrner-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.kartu-list,
+.kartu-partner {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.kartu-list img,
+.kartu-partner img {
+    width: 200px;
+    border-radius: 10px;
+}
+
+.kartu-list:hover,
+.kartu-partner:hover {
+    transform: scale(1.05);
+}
+}/* ===================== */
+/* DOKUMENTASI */
+/* ===================== */
+
+.galeri {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.foto {
+    background: white;
+    padding: 10px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    width: 250px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.foto img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.foto:hover {
+    transform: scale(1.05);
+}
+P
+/* =========================
+   KONTAK
+========================= */
+#Kontak {
+    background: #050708;
+}
+
+.kontak-box {
+   background: #6ea3a3;
+    padding: 60px 0;
+}
+}
+
+.kontak-box h3 {
+    color: #6793b1;
+    margin-bottom: 10px;
+}
+
+/* Nomor Telepon Highlight */
+.nomor {
+    background: #0d47a1;
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: bold;
+    margin: 15px 0;
+    font-size: 16px;
+}
+
+.kontak-box p {
+    margin-bottom: 8px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.contact {
+    background: #0d47a1;
+    color: white;
+    padding: 40px 0;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-section h3 {
+    margin-bottom: 15px;
+}
+
+.footer-section a {
+    color: #ffeb3b;
+    text-decoration: none;
+}
+
+.footer-section a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   COPYRIGHT
+========================= */
+#copy\ right {
+    background: #08306b;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+
+    nav .wrapper {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #Menu {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .tutor.list {
+        flex-direction: column;
+        align-items: center;
+    }
+}
